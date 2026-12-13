@@ -255,6 +255,44 @@ section.tight {
   object-position: center 30%;
 }
 
+/* ---------- Diensten overzicht ---------- */
+
+.service-card {
+  text-decoration: none;
+  display: block;
+  transition: opacity 0.2s ease;
+}
+
+.service-card:hover {
+  opacity: 0.75;
+}
+
+.service-card-price {
+  font-size: 0.9rem;
+  color: var(--color-accent);
+  margin-bottom: var(--space-xs);
+}
+
+.service-card-link {
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Breadcrumb ---------- */
+
+.breadcrumb {
+  display: inline-block;
+  font-size: 0.9rem;
+  color: var(--color-text-inverse-soft);
+  text-decoration: none;
+  margin-bottom: var(--space-sm);
+}
+
+.breadcrumb:hover {
+  color: var(--color-text-inverse);
+}
+
 /* ---------- Diensten list ---------- */
 
 .service-row {
