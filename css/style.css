@@ -463,7 +463,7 @@ section.tight {
 
 .contact-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 0.9fr 1fr 1.2fr;
   gap: var(--space-lg);
 }
 
